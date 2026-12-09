@@ -1,0 +1,9 @@
+{
+  "appId": "com.nishu.social",
+  "appName": "Nishu",
+  "webDir": "www",
+  "server": {
+    "url": "https://nishu-social.web.app/",
+    "cleartext": false
+  }
+}
